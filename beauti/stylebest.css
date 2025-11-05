@@ -1,0 +1,129 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ * {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+     text-align: justify;
+ }
+
+
+ header {
+     background: #8348FF;
+     height: 100px;
+     width: 100%;
+ }
+
+ header nav {
+     display: flex;
+     justify-content: space-between;
+     height: 100%;
+     align-items: center;
+     margin: auto;
+     width: 100%;
+     max-width: 1100px;
+ }
+
+ header nav ul {
+     display: flex;
+     width: 500px;
+     justify-content: space-between;
+     padding-right: 20px;
+     align-items: center;
+     list-style: none;
+ }
+
+ header nav ul li a {
+     text-decoration: none;
+     font-size: 25px;
+     color: #fff;
+ }
+
+ .ph img {
+     width: 200px;
+     margin: 50px;
+ }
+
+ #contaner {
+     width: 1100px;
+     padding: 0 20px;
+     margin: auto;
+ }
+
+
+ .f {
+     display: flex;
+     justify-content: space-between;
+     margin-bottom: 175px;
+ }
+
+ .f .g {
+     border: 1px solid rgba(131, 72, 255, 0.5);
+     background: rgba(131, 72, 255, 0.15);
+     border-radius: 5px;
+     text-align: center;
+     padding: 15px;
+     margin-right: 18px;
+
+ }
+ .adca img {
+     width: 100%;
+ }
+  .i h1 {
+     background: #8348FF;
+     text-align: center;
+     color: #fff;
+     height: 50px;
+     width: 100%;
+     border-radius: 5px;
+     margin-bottom: 50px;
+     margin-top: 50px;
+
+
+ }
+  .dubey p {
+     text-align: center;
+     color: #8348FF;
+     font-size: 18px;
+ }
+
+ .dubey p span {
+     color: black;
+ }
+
+ 
+ footer {
+     margin-top: 20px;
+     height: 150px;
+     font-size: 18px;
+     background: #8348FF;
+     color: #fff;
+     width: 100%;
+ }
+
+ footer nav {
+     width: 100%;
+     max-width: 1100px;
+     margin: auto;
+
+ }
+
+ footer ul {
+     display: flex;
+     justify-content: space-between;
+     padding-top: 40px;
+ }
+
+ footer ul li {
+     padding-left: 10px;
+     padding-right: 10px;
+     list-style: none;
+ }
+
+ footer nav p {
+     text-align: center;
+     padding-top: 40px;
+
+ }
+

@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    height: 60px;
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    background: blue;
+    overflow: hidden;
+
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    padding: 0 50px 0 40px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    width: 450px;
+    justify-content: space-between;
+
+
+}
+
+header nav ul li a {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+#computer {
+    display: flex;
+    max-width: 100%;
+    width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+    padding-bottom: 50px;
+    border-bottom: 5px solid blue;
+
+}
+
+#computer .content {
+    margin-top: 100px;
+}
+
+#computer .content p {
+    text-align: justify;
+    font-size: 20px;
+}
+
+.content h1 {
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 38px;
+}
+
+#computer .content .course {
+    color: blue;
+}
+
+button {
+    width: 40%;
+    margin-top: 20px;
+    height: 35px;
+    background: blue;
+    outline: none;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+
+}
+
+#computer img {
+    height: 100%;
+}
+
+.education h1 {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.Institute {
+    display: flex;
+    max-width: 100%;
+    width: 1000px;
+    margin: auto;
+
+}
+
+.Institute .teacher {
+    border: 2px solid rgb(201, 176, 225);
+    margin-left: 10px;
+    background: rgb(221, 207, 234);
+}
+
+.teacher:hover {
+    background: blueviolet;
+}
+
+.Institute .teacher img {
+    display: flex;
+    margin: auto;
+    margin-top: 15px;
+}
+
+.Institute .teacher p {
+    text-align: justify;
+    padding: 15px;
+}
+
+.education h2 {
+    max-width: 100%;
+    width: 1000px;
+    text-align: center;
+    background: blue;
+    color: #fff;
+    height: 40px;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 60px;
+    padding-top: 8px;
+ 
+}
+
+.star {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.adca {
+
+    border: 2px solid rgb(115, 115, 216);
+    width: 1000px;
+    max-width: 100%;
+    margin: auto;
+    padding: 12px;
+    background: rgb(184, 163, 203);
+    margin-left: 15px;
+}
+
+.adca img {
+    width: 100%;
+    height: 50%;
+}
+
+.adca p {
+    /* margin-top: 10px; */
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.solid {
+    color: blue;
+    margin-bottom: 4px;
+}
+
+.com {
+    display: flex;
+}
+
+.solid1 {
+    color: #544e4eb7;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+}
+
+.user p {
+    padding-left: 10px;
+}
+
+.com1 i {
+    color: blue;
+}
+
+.com1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#menuBtn {
+    display: none;
+}
+
+.star button {
+    width: 100%;
+    border-radius: 5px;
+    color: #c7bebe;
+}
+
+
+
+
+@media (max-width: 750px) {
+
+   #notes{
+    width: 100%;
+    /* padding: 10px; */
+   }
+
+    #menuBtn {
+        display: block;
+        color: #fff;
+        font-size: 25px;
+    }
+   
+    #computer {
+        flex-direction: column;
+    }
+    .Institute {
+        flex-direction: column;
+        padding: 10px;
+        width: 100%;
+        background: red;
+        /* max-width: 1000px; */
+    }
+    .Institute .teacher{
+        margin-top: 10px;
+    }
+    .star{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .star .adca{
+        margin-top: 10px;
+    }
+
+    .content h1 {
+        font-size: 30px;
+    }
+
+
+    #box {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header nav ul {
+        position: absolute;
+        top: 80px;
+        width: 100px;
+        background: #0ef;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 10px;
+        right: 100%;
+    }
+
+    header nav ul li {
+        margin-top: 10px;
+    }
+
+    header nav ul.active {
+        right: 0;
+    }
+
+
+}

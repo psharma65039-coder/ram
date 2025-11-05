@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    
+    
+}
+.form{
+    /* box-shadow: 0  0 10px blue; */
+    border-radius: 5px;
+    padding: 10px;
+    background: skyblue;
+    margin-top: 400px;
+    
+}
+.form input{
+    width: 100%;
+    margin-top: 10px;
+    height: 35px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: white;
+    color: black;
+} 
+input::placeholder{
+    color: blue;
+}  
+.form h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.form button{
+    width: 50%;
+    margin-top: 10px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+    background: white;
+    color: black;
+
+}
+.form button::hover{
+    background: blue;
+}

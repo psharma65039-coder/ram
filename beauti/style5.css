@@ -1,0 +1,220 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ * {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+     text-align: justify;
+ }
+
+ header {
+     background: #8348FF;
+     height: 100px;
+     width: 100%;
+ }
+
+ header nav {
+     display: flex;
+     justify-content: space-between;
+     height: 100%;
+     align-items: center;
+     margin: auto;
+     width: 100%;
+     max-width: 1100px;
+ }
+
+ header nav ul {
+     display: flex;
+     width: 500px;
+     justify-content: space-between;
+     padding-right: 20px;
+     align-items: center;
+     list-style: none;
+ }
+
+ header nav ul li a {
+     text-decoration: none;
+     font-size: 25px;
+     color: #fff;
+ }
+
+ .ph img {
+     width: 200px;
+     margin: 50px;
+ }
+
+ #menuBtn {
+     display: none;
+
+ }
+
+
+ #contaner {
+     max-width: 100%;
+     width: 600px;
+     padding: 0 20px;
+     margin: auto;
+
+ }
+
+
+
+ form {
+     background: #8348FF;
+     margin-top: 30px;
+     border-radius: 7px;
+     width: 100%;
+     height: 100%;
+     padding: 25px;
+     text-align: end;
+ }
+
+ form h2 {
+     color: #fff;
+     border-bottom: 4px solid #fff;
+     width: 200px;
+     margin-bottom: 10px;
+ }
+
+ form input {
+     padding: 0 10px;
+     margin-bottom: 10px;
+     height: 35px;
+     border-radius: 9px;
+     border: 1px solid #ffffffb3;
+     outline: none;
+     background: rgba(255, 255, 255, 0.2);
+     color: #dadada;
+ }
+
+ form input::placeholder {
+     color: #dadada;
+ }
+
+ input::-webkit-outer-spin-button,
+ input::-webkit-inner-spin-button {
+     -webkit-appearance: none;
+     margin: 0;
+ }
+
+
+ .name {
+     width: 100%;
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .name input {
+     height: 40px;
+     width: 49%;
+     font-size: 15px;
+
+ }
+
+ select {
+     padding-left: 9px;
+     margin-bottom: 10px;
+     border-radius: 9px;
+     border: 1px solid #ffffffb3;
+     outline: none;
+     background: rgba(255, 255, 255, 0.2);
+     height: 40px;
+     width: 48%;
+     /* color: #9c2626; */
+     color: #ccc;
+     font-size: 15px;
+ }
+ 
+ select option{
+    color: #606060;
+ }
+
+ .number {
+     width: 100%;
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .number input {
+     width: 50%;
+ }
+
+ #office option {
+     color: black;
+
+ }
+
+ form .text textarea {
+     background: rgba(255, 255, 255, 0.2);
+     color: #dadada;
+     width: 100%;
+     height: 100px;
+     font-size: 15px;
+     padding: 0 10px;
+     border-radius: 9px;
+     border: 1px solid #ffffffb3;
+     outline: none;
+     overflow: hidden;
+     padding-top: 10px;
+     resize: none;
+ }
+
+ form .text textarea::placeholder {
+     color: #dadada;
+
+ }
+
+ form button {
+     margin-top: 10px;
+     width: 180px;
+     height: 40px;
+     text-align: center;
+     font-size: 17px;
+     color: #8348FF;
+     border-radius: 2px;
+     border: none;
+     outline: none;
+
+ }
+
+
+ @media (max-width: 750px) {
+
+     header nav ul {
+         position: absolute;
+         top: 110px;
+         background: #8348FF;
+         flex-direction: column;
+         width: 100%;
+         left: -100%;
+     }
+
+     .ph img {
+         margin-left: 10px;
+     }
+
+     #menuBtn {
+         display: block;
+         font-size: 35px;
+         color: #fff;
+         margin-right: 20px;
+     }
+
+     .ph {
+         display: flex;
+         justify-content: space-between;
+         width: 100%;
+         align-items: center;
+     }
+
+     header nav ul.active {
+         left: 0;
+     }
+
+     #contaner {
+         width: 100%;
+     }
+
+
+ }

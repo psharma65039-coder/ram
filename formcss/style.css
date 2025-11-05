@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: skyblue;
+}
+img{
+    width: 100%;
+}
+#container{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    height: 100%;
+}
+.card{
+    background: yellow;
+    margin-left: 10px;
+    width: 370px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card h1 {
+    padding: 10px;
+}
+.card p{
+    padding: 10px;
+}
+.jane img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    padding-right: 10px;
+}
+.jane{
+    display: flex;
+    margin-top: 20px;
+    padding-left: 10px;
+}
+.food button{
+    background: rgb(142, 142, 229);
+    outline: none;
+    border: none;
+    height: 25px;
+    margin-left: 7px;
+    width: 100px;
+    border-radius: 20px;
+    color: #fff;
+}
+.technolagy button{
+    background: orange;
+    outline: none;
+    border: none;   
+     height: 25px;
+    margin-left: 7px;
+    width: 70px;
+    border-radius: 20px;
+    color: #fff;
+}
+.moble button{
+    background: red;
+    outline: none;
+    border: none;
+    height: 25px;
+    margin-left: 7px;
+    width: 100px;
+    border-radius: 20px;
+    color: #fff;
+}
+
+
+@media ( max-width: 750px) {
+    body{
+        padding: 20px;
+    }
+    #container{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .card{
+        margin-top: 12px;
+        width: 100%;
+    }
+}

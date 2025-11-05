@@ -1,0 +1,549 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ * {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+     text-align: justify;
+ }
+
+
+ header {
+     background: #8348FF;
+     height: 100px;
+     width: 100%;
+ }
+
+ header nav {
+     display: flex;
+     justify-content: space-between;
+     height: 100%;
+     align-items: center;
+     margin: auto;
+     width: 100%;
+     max-width: 1100px;
+ }
+
+ header nav ul {
+     display: flex;
+     width: 500px;
+     justify-content: space-between;
+     padding-right: 20px;
+     align-items: center;
+     list-style: none;
+ }
+
+ header nav ul li a {
+     text-decoration: none;
+     font-size: 25px;
+     color: #fff;
+ }
+
+ .ph img {
+     width: 200px;
+     margin: 50px;
+ }
+
+ #menuBtn {
+     display: none;
+
+ }
+
+ #contaner {
+     width: 1100px;
+     padding: 0 20px;
+     margin: auto;
+ }
+
+ #b {
+     display: flex;
+     border-bottom: 5px solid #8348FF;
+     padding-bottom: 50px;
+     font-size: 20px;
+     width: 100%;
+ }
+
+ .c {
+     margin-top: 110px;
+     padding-bottom: 40px;
+ }
+
+ .d {
+     width: 100%;
+     height: 100%;
+     margin-top: auto;
+ }
+
+ .c h1 {
+     color: #8348FF;
+
+ }
+
+ .c button {
+     width: 50%;
+     height: 42px;
+     margin-top: 18px;
+     background: #8348FF;
+     /* color: #fff; */
+     font-size: 20px;
+     border: none;
+     text-align: center;
+ }
+ .c button a{
+    color: #fff;
+    text-decoration: none;
+ }
+
+ .e {
+     margin: auto;
+     margin-top: 50px;
+ }
+
+ .h h2 {
+     padding-bottom: 50px;
+     text-align: center;
+     color: rgba(333333);
+ }
+
+ .f {
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .f .g {
+     border: 1px solid rgba(131, 72, 255, 0.5);
+     background: rgba(131, 72, 255, 0.15);
+     border-radius: 5px;
+     text-align: center;
+     padding: 15px;
+     margin-right: 18px;
+
+ }
+
+ .g .comp p {
+     font-size: 20px;
+ }
+
+ .g {
+     width: 320px;
+     /* background: red; */
+
+ }
+
+ .seo {
+
+     display: flex;
+     display: none;
+
+ }
+ .load{
+    text-align: center;
+    margin-top: 50px;
+ }
+ .load button{
+    width: 200px;
+    text-align: center;
+    height: 40px;
+    background: #8348FF;
+    color: #fff;
+    font-size: 20px;
+    border: none;
+ }
+
+ .seo1 {
+     border: 2px solid red;
+     background: #d9c8fe;
+     border-radius: 5px;
+     padding: 15px;
+     margin-top: 20px;
+     width: 350px;
+     margin-right: 18px;
+     font-size: 18px;
+
+ }
+
+ .png img {
+     height: 200px;
+     width: 100%;
+ }
+
+
+
+ .i h1 {
+     background: #8348FF;
+     text-align: center;
+     color: #fff;
+     height: 50px;
+     width: 100%;
+     border-radius: 5px;
+     margin-bottom: 50px;
+     margin-top: 50px;
+
+
+ }
+
+
+ .adc img {
+     height: 200px;
+     width: 100%;
+     margin-bottom: 10px;
+
+ }
+
+ .k i {
+     color: #8348FF;
+     padding-bottom: 15px;
+     font-size: 22px;
+ }
+
+ .l button {
+     width: 100%;
+     height: 40px;
+     text-align: center;
+     background: #8348FF;
+     border-radius: 5px;
+     border: none;
+     outline: none;
+     color: #fff;
+     font-size: 18px;
+     margin-top: 10px;
+
+ }
+
+ .k {
+     display: flex;
+     margin-top: 10px;
+ }
+
+ #up {
+     color: hsl(0, 1%, 65%);
+ }
+
+ .p {
+     display: flex;
+ }
+
+ .p i {
+     color: #8348FF;
+ }
+
+ .m {
+     display: flex;
+     justify-content: space-between;
+     font-size: 20px;
+ }
+
+ .m p {
+     padding-left: 8px;
+     margin-bottom: 5px;
+ }
+
+ .o {
+     display: flex;
+ }
+
+ .o i {
+
+     margin-top: 5px;
+     color: #272727;
+ }
+
+ .adca img {
+     width: 100%;
+ }
+
+ .dubey p {
+     text-align: center;
+     color: #8348FF;
+     font-size: 18px;
+ }
+
+ .dubey p span {
+     color: black;
+ }
+
+ .zz {
+     margin-bottom: 200px;
+ }
+
+ .z .x {
+     margin-bottom: 10px;
+     background: #8282eb;
+     display: flex;
+     justify-content: space-between;
+     padding: 10px;
+     border-top-left-radius: 5px;
+     border-top-right-radius: 5px;
+     height: 50px;
+     /* margin-bottom: 500px; */
+
+
+ }
+
+ .z .x i {
+     align-items: center;
+     cursor: pointer;
+
+ }
+
+ .z p {
+     background: #e3d8fd;
+     padding: 10px;
+     border-bottom-left-radius: 5px;
+     border-bottom-right-radius: 5px;
+     display: none;
+
+ }
+
+ .z .detailsZ.active {
+     display: block;
+
+ }
+
+
+
+ footer {
+     margin-top: 20px;
+     height: 150px;
+     font-size: 18px;
+     background: #8348FF;
+     color: #fff;
+     width: 100%;
+ }
+
+ footer nav {
+     width: 100%;
+     max-width: 1100px;
+     margin: auto;
+
+ }
+
+ footer ul {
+     display: flex;
+     justify-content: space-between;
+     padding-top: 40px;
+ }
+
+ footer ul li {
+     padding-left: 10px;
+     padding-right: 10px;
+     list-style: none;
+ }
+
+ footer nav p {
+     text-align: center;
+     padding-top: 40px;
+
+ }
+
+ .search {
+     display: flex;
+     margin-top: 50px;
+     margin-bottom: 50px;
+     background: #dbcaff;
+     justify-content: space-between;
+     padding-left: 12px;
+     padding-right: 12px;
+     border-radius: 8px;
+ }
+
+ .search i {
+     font-size: 25px;
+     margin-top: 15px;
+     color: #8348FF;
+ }
+
+ .search input {
+     background: #dbcaff;
+     color: #0f0e0e;
+     width: 100%;
+     height: 60px;
+     border: none;
+     outline: none;
+     font-size: 22px;
+ }
+
+ .aa {
+     margin-top: 20px;
+     margin-bottom: 20px;
+ }
+
+ .about img {
+     margin-top: 30px;
+     margin-bottom: 50px;
+     width: 100%;
+
+ }
+
+ .about1 h1 {
+     margin-top: 25px;
+ }
+
+ .about1 p {
+     margin-top: 15px;
+ }
+
+ #ccc {
+     margin-top: 20px;
+ }
+
+ .photo {
+     display: flex;
+     margin-top: 30px;
+     width: 100%;
+     padding-right: 7px;
+     padding-left: 7px;
+ }
+
+ .photo img {
+     width: 100%;
+     height: 100%;
+     overflow: hidden;
+     border: 2px solid hsl(259, 95%, 65%);
+     padding: 15px 10px 13px;
+     margin-left: 10px;
+     background: #DAC9FF;
+ }
+
+ .now input {
+     height: 50px;
+     width: 100%;
+     padding: 0 20px;
+     border-radius: 3px 0 0 3px;
+     border: 2px solid hsl(259, 95%, 83%);
+     font-size: 20px;
+ }
+
+ .now {
+     display: flex;
+ }
+
+ .now button {
+     background: #8348FF;
+     color: #fff;
+     text-align: center;
+     height: 50px;
+     width: 150px;
+     border: none;
+     border-radius: 0 3px 3px 0;
+     font-size: 18px;
+ }
+
+
+
+
+
+
+
+ @media (max-width: 750px) {
+     header nav ul {
+         position: absolute;
+         top: 110px;
+         background: #8348FF;
+         flex-direction: column;
+         width: 100%;
+         left: -100%;
+     }
+
+     .ph img {
+         margin-left: 10px;
+     }
+
+     #menuBtn {
+         display: block;
+         display: flex;
+         font-size: 35px;
+         color: #fff;
+         margin-right: 20px;
+     }
+
+     .ph {
+         display: flex;
+         justify-content: space-between;
+         width: 100%;
+         align-items: center;
+     }
+
+     header nav ul.active {
+         left: 0;
+     }
+
+     #contaner {
+         width: 100%;
+     }
+
+     #b {
+         width: 100%;
+         flex-direction: column;
+         padding: 20px;
+
+     }
+
+     #b .c p {
+         font-size: 20px;
+         font-family: 'Roboto Slab', serif;
+     }
+
+     #b button {
+         width: 50%;
+     }
+
+     .d {
+         text-align: center;
+     }
+
+     .d img {
+         width: 80%;
+     }
+
+     .e {
+         width: 100%;
+     }
+
+     .f {
+         flex-direction: column;
+         width: 100%;
+         margin: auto;
+     }
+     .seo{
+        flex-direction: column;
+        width: 100%;
+        margin: auto;
+     }
+
+     .g {
+         width: 100%;
+         margin-bottom: 20px;
+
+     }
+     .seo1{
+        width: 100%;
+     }
+
+     footer nav ul {
+         height: 100%;
+         background: #8348FF;
+         flex-direction: column;
+         width: 100%;
+     }
+
+     footer nav ul li {
+         margin-top: 8px;
+     }
+
+     footer nav p {
+         background: #8348FF;
+     }
+
+     .photo {
+         flex-direction: column;
+         width: 100%;
+     }
+
+     .photo img {
+         margin-top: 10px;
+         width: 100%;
+     }
+
+ }

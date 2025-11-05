@@ -1,0 +1,371 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ * {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+     text-align: justify;
+ }
+
+
+ header {
+     background: #8348FF;
+     height: 100px;
+     width: 100%;
+ }
+
+ header nav {
+     display: flex;
+     justify-content: space-between;
+     height: 100%;
+     align-items: center;
+     margin: auto;
+     width: 100%;
+     max-width: 1100px;
+ }
+
+ header nav ul {
+     display: flex;
+     width: 500px;
+     justify-content: space-between;
+     padding-right: 20px;
+     align-items: center;
+     list-style: none;
+ }
+
+ header nav ul li a {
+     text-decoration: none;
+     font-size: 25px;
+     color: #fff;
+ }
+
+ .ph img {
+     width: 200px;
+     margin: 50px;
+ }
+
+ #menuBtn {
+     display: none;
+
+ }
+
+
+
+ #contaner {
+     width: 100%;
+     max-width: 1000px;
+     margin: auto;
+ }
+
+ .Diploma {
+     width: 100%;
+     height: 100%;
+     background: #b9a8df;
+     margin: 15px 0 15px;
+     padding: 20px;
+     border-radius: 10px;
+     /* height: 210px; */
+     display: flex;
+ }
+
+ .Diploma1 {
+     width: 100%;
+
+ }
+
+
+ .Diploma1 h2 {
+     /* font-size: 26px; */
+     font-weight: 400;
+     margin-bottom: 5px;
+ }
+
+ .Diploma1 button {
+     background: #8348FF;
+     width: 210px;
+     border-radius: 4px;
+     height: 40px;
+     text-align: center;
+     border: none;
+     outline: none;
+     margin-top: 15px;
+ }
+
+ .Diploma1 button a {
+     color: #fff;
+     font-size: 17px;
+     text-decoration: none;
+
+ }
+
+ .Diploma2 {
+     /* width: 100%; */
+     display: flex;
+     justify-content: space-between;
+     width: 200px;
+     font-size: 21px;
+     margin-top: 12px;
+ }
+
+ .Diploma3 {
+     display: flex;
+     align-items: center;
+ }
+
+ .Diploma3 i {
+     /* color: #8348FF; */
+     padding-right: 8px;
+
+ }
+
+ .Diploma img {
+     width: 300px;
+     padding-right: 20px;
+
+ }
+
+
+ .Notes {
+     width: 100%;
+     display: flex;
+     justify-content: space-around;
+     background: #8348FF;
+     color: #fff;
+     padding: 20px 30px;
+     border-radius: 10px;
+ }
+
+
+ .Notes1 p {
+     margin-top: 5px;
+
+ }
+
+ .Notes1 img {
+     width: 100%;
+     height: 90px;
+ }
+
+ .Duration {
+    width: 100%;
+    color: #fff;
+    display: flex;
+    margin-top: 10px;
+    font-size: 18px;
+    align-items: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.Weekly {
+     background: #8348FF;
+     width: 100%;
+     margin-left: 3px;
+     padding: 15px;
+
+ }
+
+  .Weekly h3{
+    text-align: center;
+  }
+
+  .Weekly p{
+    text-align: center;
+  }
+
+ .Description {
+     margin-top: 20px;
+     margin-bottom: 20px;
+ }
+
+ .Description1 {
+     margin-bottom: 20px;
+ }
+
+ .Description1 h2 {
+     margin-bottom: 7px;
+     font-weight: 500px;
+     font-size: 30px;
+ }
+
+ .Description1 p {
+     font-size: 16px;
+     font-weight: 400;
+     text-align: justify;
+ }
+
+ .Description2 h2 {
+     margin-bottom: 7px;
+     font-weight: 500px;
+     font-size: 30px;
+ }
+ .Description2 ul li{
+    font-size: 20px;
+    margin-top: 10px;
+    position: relative;
+    margin-left: 40px;
+    
+ }
+
+ .Description2 ul li::after{
+    content: '';
+    position: absolute;
+    height: 13px;
+    width: 13px;
+    background: #8348FF;
+    left: -25px;
+    border-radius: 50%;
+    top: 6px;
+
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+ footer {
+     margin-top: 10%;
+     height: 150px;
+     font-size: 18px;
+     background: #8348FF;
+     color: #fff;
+     width: 100%;
+ }
+
+ footer nav {
+     width: 100%;
+     max-width: 1100px;
+     margin: auto;
+
+ }
+
+ footer ul {
+     display: flex;
+     justify-content: space-between;
+     padding-top: 40px;
+ }
+
+ footer ul li {
+     padding-left: 10px;
+     padding-right: 10px;
+     list-style: none;
+     
+    }
+    footer ul li a{
+      color: #fff;
+
+  }
+
+ footer nav p {
+     text-align: center;
+     padding-top: 40px;
+
+ }
+
+
+
+
+
+
+ @media (max-width: 750px) {
+     header nav ul {
+         position: absolute;
+         top: 110px;
+         background: #8348FF;
+         flex-direction: column;
+         width: 100%;
+         left: -100%;
+     }
+
+     .ph img {
+         margin-left: 10px;
+     }
+
+     #menuBtn {
+         display: block;
+         display: flex;
+         font-size: 35px;
+         color: #fff;
+         margin-right: 20px;
+     }
+
+     .ph {
+         display: flex;
+         justify-content: space-between;
+         width: 100%;
+         align-items: center;
+     }
+
+     header nav ul.active {
+         left: 0;
+     }
+
+     #contaner {
+         padding: 20px;
+     }
+
+     .Diploma {
+         display: flex;
+         flex-direction: column;
+     }
+
+     .Diploma1 {
+         width: 100%;
+         padding-top: 20px;
+     }
+
+     .Diploma1 button {
+         width: 100%;
+     }
+
+     .Diploma img {
+         width: 100%;
+     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     footer nav ul {
+         height: 100%;
+         background: #8348FF;
+         flex-direction: column;
+         width: 100%;
+     }
+
+     footer nav ul li {
+         margin-top: 8px;
+     }
+
+     footer nav p {
+         background: #8348FF;
+     }
+
+     .photo {
+         flex-direction: column;
+         width: 100%;
+     }
+
+     .photo img {
+         margin-top: 10px;
+         width: 100%;
+     }
+ }

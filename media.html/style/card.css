@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+#bigbox{
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 150px;
+    max-width: 100%;
+    width: 1000px;
+    background: skyblue ;
+}
+
+
+
+#container{
+    margin-left: 10px;
+    margin-top: 10px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;    width: 300px;
+    height: 400px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.html{
+    border-bottom-right-radius: 100%;
+    border-bottom-left-radius: 100%;
+    background: linear-gradient(#da3908, #ff4500);
+    height: 180px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    padding-top: 5px;
+    padding-left: 10px;
+
+}
+.html i{
+    font-size: 60px;
+    color: #fff;
+}
+h2{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+.login button{
+    width: 30%;
+    margin-top: 15px;
+    height: 30px;
+    background: linear-gradient(#da3908, #ff4500);
+    color: #fff;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+#you{
+    background: rgb(96, 94, 94);
+    width: 250px;
+    height: 100%;
+    text-align: center;
+    margin-left: 10px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+#you button{
+    width: 100%;
+    height: 35px;
+    margin-top: 10px;
+    background: #fb00a3;
+    border: none;
+    color: #fff;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.developer h1{
+    color: #fb00a3;
+    margin-bottom: 5px;
+
+}
+.developer p{
+    color: #fff;
+    
+}
+.developer{
+    position: relative;
+    bottom: 15px;
+}
+.developer h3{
+    color: #fff;
+    margin-top: 5px;
+}
+.user{
+    background: #ffffff;
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    border-radius: 100%;
+    text-align: center;
+    border: 4px solid #fb00a3;
+    overflow: hidden;
+    position: relative;
+    bottom: 40px;
+    
+}
+.brands i{
+    font-size: 20px;
+    color: #fff;
+    background: #fb00a3;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+    padding-top: 10px;
+
+}
+.user i{
+    font-size: 90px;
+    padding-top: 10px;
+    
+
+}
+
+
+
+
+
+ .ser img{
+    width: 100%;
+    
+}
+#day{
+    /* background: red; */
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;    width: 300px;
+    width: 300px;
+    margin-left: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    
+}
+.read{
+    display: flex;
+    background: hsl(336, 93%, 49%);
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 13px;
+    height: 50px;
+    color: #fff;
+}
+.read h1{
+    font-size: 18px;
+}
+.box{
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.ago h4{
+    color: hsl(336, 100%, 50%);
+    
+}
+.ago p{
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+@media (max-width: 750px) {
+    body{
+        padding: 20px;
+    }
+    #bigbox{
+        flex-direction: column;
+        padding: 20px;
+        background: none;
+    }
+    #container{
+        width: 100%;
+    }
+    #you{
+        width: 100%;
+    }
+    #day{
+        width: 100%;
+    }
+
+    
+}
+
+
+
+
+
+
